@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Creative Web Developer Portfolio">
+    <title>Alex Morgan | Creative Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-follower" id="cursor-follower"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="ph-fill ph-code"></i></span>
+                <span class="logo-text">Alex<span class="accent">.</span>dev</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="theme-toggle"><i class="ph ph-sun" id="theme-icon"></i></button>
+                <a href="#contact" class="nav-cta"><span>Let's Talk</span><i class="ph ph-arrow-right"></i></a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn"><span class="hamburger"></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge"><i class="ph ph-sparkle"></i><span>Available for freelance</span></div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Crafting Digital</span>
+                        <span class="title-line gradient-text">Experiences</span>
+                        <span class="title-line">With Code & Creativity</span>
+                    </h1>
+                    <p class="hero-description">I'm a passionate web developer transforming ideas into stunning, interactive digital experiences.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary"><span>View My Work</span><i class="ph ph-arrow-down"></i></a>
+                        <a href="#contact" class="btn btn-secondary"><i class="ph ph-envelope"></i><span>Get In Touch</span></a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item"><span class="stat-number" data-count="5">0</span><span class="stat-label">Years Experience</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item"><span class="stat-number" data-count="50">0</span><span class="stat-label">Projects Completed</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item"><span class="stat-number" data-count="30">0</span><span class="stat-label">Happy Clients</span></div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1"><i class="ph-fill ph-figma-logo"></i></div>
+                    <div class="floating-card card-2"><i class="ph-fill ph-github-logo"></i></div>
+                    <div class="floating-card card-3"><i class="ph-fill ph-terminal"></i></div>
+                    <div class="hero-image-container">
+                        <div class="hero-image-wrapper">
+                            <div class="hero-image-bg"></div>
+                            <div class="hero-avatar"><i class="ph-fill ph-user"></i></div>
+                        </div>
+                    </div>
+                    <div class="code-snippet">
+                        <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                        <pre class="code-content"><span class="keyword">const</span> dev = {
+  <span class="property">name</span>: <span class="string">"Alex"</span>,
+  <span class="property">skills</span>: [<span class="string">"React"</span>]
+};</pre>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div><span>Scroll</span></div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="ph ph-user-circle"></i>About Me</span>
+                    <h2 class="section-title">Passionate About <span class="gradient-text">Meaningful Experiences</span></h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">Hi! I'm Alex, a creative web developer with 5+ years of experience crafting beautiful digital products.</p>
+                        <div class="about-details">
+                            <div class="about-card"><div class="about-card-icon"><i class="ph-fill ph-lightbulb"></i></div><h3>Creative Solver</h3><p>Finding elegant solutions to complex challenges.</p></div>
+                            <div class="about-card"><div class="about-card-icon"><i class="ph-fill ph-rocket-launch"></i></div><h3>Performance</h3><p>Building fast, optimized applications.</p></div>
+                            <div class="about-card"><div class="about-card-icon"><i class="ph-fill ph-heart"></i></div><h3>Passionate</h3><p>Continuously learning new technologies.</p></div>
+                        </div>
+                        <a href="#" class="btn btn-outline"><i class="ph ph-download-simple"></i><span>Download Resume</span></a>
+                    </div>
+                    <div class="about-image">
+                        <div class="about-image-wrapper"><div class="about-image-bg"></div><div class="about-avatar"><i class="ph-fill ph-code"></i></div></div>
+                        <div class="experience-badge"><span class="exp-number">5+</span><span class="exp-text">Years</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag"><i class="ph ph-stack"></i>My Skills</span>
+                    <h2 class="section-title">Technologies I <span class="gradient-text">Work With</span></h2>
+                </div>
+                <div class="skills-tabs">
+                    <button class="skill-tab active" data-tab="frontend"><i class="ph ph-browser"></i><span>Frontend</span></button>
+                    <button class="skill-tab" data-tab="backend"><i class="ph ph-database"></i><span>Backend</span></button>
+                    <button class="skill-tab" data-tab="tools"><i class="ph ph-wrench"></i><span>Tools</span></button>
+                </div>
+                <div class="skills-content">
+                    <div class="skills-panel active" id="frontend">
+                        <div class="skill-grid">
+                            <div class="skill-card"><div class="skill-icon html"><i class="ph-fill ph-file-html"></i></div><span class="skill-name">HTML5</span><div class="skill-level"><div class="level-bar" style="--level: 95%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon css"><i class="ph-fill ph-file-css"></i></div><span class="skill-name">CSS3</span><div class="skill-level"><div class="level-bar" style="--level: 90%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon js"><i class="ph-fill ph-file-js"></i></div><span class="skill-name">JavaScript</span><div class="skill-level"><div class="level-bar" style="--level: 92%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon react"><i class="ph-fill ph-atom"></i></div><span class="skill-name">React</span><div class="skill-level"><div class="level-bar" style="--level: 88%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon vue"><i class="ph-fill ph-browsers"></i></div><span class="skill-name">Vue.js</span><div class="skill-level"><div class="level-bar" style="--level: 85%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon ts"><i class="ph-fill ph-file-ts"></i></div><span class="skill-name">TypeScript</span><div class="skill-level"><div class="level-bar" style="--level: 80%"></div></div></div>
+                        </div>
+                    </div>
+                    <div class="skills-panel" id="backend">
+                        <div class="skill-grid">
+                            <div class="skill-card"><div class="skill-icon node"><i class="ph-fill ph-tree-structure"></i></div><span class="skill-name">Node.js</span><div class="skill-level"><div class="level-bar" style="--level: 85%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon python"><i class="ph-fill ph-file-py"></i></div><span class="skill-name">Python</span><div class="skill-level"><div class="level-bar" style="--level: 78%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon mongo"><i class="ph-fill ph-leaf"></i></div><span class="skill-name">MongoDB</span><div class="skill-level"><div class="level-bar" style="--level: 82%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon postgres"><i class="ph-fill ph-database"></i></div><span class="skill-name">PostgreSQL</span><div class="skill-level"><div class="level-bar" style="--level: 75%"></div></div></div>
+                        </div>
+                    </div>
+                    <div class="skills-panel" id="tools">
+                        <div class="skill-grid">
+                            <div class="skill-card"><div class="skill-icon git"><i class="ph-fill ph-git-branch"></i></div><span class="skill-name">Git</span><div class="skill-level"><div class="level-bar" style="--level: 90%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon docker"><i class="ph-fill ph-package"></i></div><span class="skill-name">Docker</span><div class="skill-level"><div class="level-bar" style="--level: 75%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon figma"><i class="ph-fill ph-figma-logo"></i></div><span class="skill-name">Figma</span><div class="skill-level"><div class="level-bar" style="--level: 85%"></div></div></div>
+                            <div class="skill-card"><div class="skill-icon vscode"><i class="ph-fill ph-code"></i></div><span class="skill-name">VS Code</span><div class="skill-level"><div class="level-bar" style="--level: 95%"></div></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="ph ph-folder-open"></i>My Projects</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+                </div>
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card featured" data-category="web">
+                        <div class="project-image"><div class="project-placeholder"><i class="ph-fill ph-shopping-cart"></i></div><div class="project-overlay"><a href="#" class="project-link"><i class="ph ph-arrow-up-right"></i></a><a href="#" class="project-link"><i class="ph ph-github-logo"></i></a></div></div>
+                        <div class="project-content"><div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span></div><h3 class="project-title">E-Commerce Platform</h3><p class="project-description">Full-featured e-commerce with real-time inventory.</p></div>
+                    </article>
+                    <article class="project-card" data-category="web">
+                        <div class="project-image"><div class="project-placeholder"><i class="ph-fill ph-chats-circle"></i></div><div class="project-overlay"><a href="#" class="project-link"><i class="ph ph-arrow-up-right"></i></a><a href="#" class="project-link"><i class="ph ph-github-logo"></i></a></div></div>
+                        <div class="project-content"><div class="project-tags"><span class="tag">Vue.js</span><span class="tag">Socket.io</span></div><h3 class="project-title">Real-time Chat</h3><p class="project-description">Modern chat with video calling features.</p></div>
+                    </article>
+                    <article class="project-card" data-category="mobile">
+                        <div class="project-image"><div class="project-placeholder"><i class="ph-fill ph-heartbeat"></i></div><div class="project-overlay"><a href="#" class="project-link"><i class="ph ph-arrow-up-right"></i></a><a href="#" class="project-link"><i class="ph ph-github-logo"></i></a></div></div>
+                        <div class="project-content"><div class="project-tags"><span class="tag">React Native</span></div><h3 class="project-title">Fitness Tracker</h3><p class="project-description">Health tracking with workout plans.</p></div>
+                    </article>
+                    <article class="project-card" data-category="design">
+                        <div class="project-image"><div class="project-placeholder"><i class="ph-fill ph-paint-brush"></i></div><div class="project-overlay"><a href="#" class="project-link"><i class="ph ph-arrow-up-right"></i></a><a href="#" class="project-link"><i class="ph ph-github-logo"></i></a></div></div>
+                        <div class="project-content"><div class="project-tags"><span class="tag">Figma</span><span class="tag">UI/UX</span></div><h3 class="project-title">Design System</h3><p class="project-description">Comprehensive design system with components.</p></div>
+                    </article>
+                    <article class="project-card" data-category="web">
+                        <div class="project-image"><div class="project-placeholder"><i class="ph-fill ph-chart-line-up"></i></div><div class="project-overlay"><a href="#" class="project-link"><i class="ph ph-arrow-up-right"></i></a><a href="#" class="project-link"><i class="ph ph-github-logo"></i></a></div></div>
+                        <div class="project-content"><div class="project-tags"><span class="tag">Next.js</span><span class="tag">D3.js</span></div><h3 class="project-title">Analytics Dashboard</h3><p class="project-description">Data visualization with interactive charts.</p></div>
+                    </article>
+                    <article class="project-card" data-category="mobile">
+                        <div class="project-image"><div class="project-placeholder"><i class="ph-fill ph-wallet"></i></div><div class="project-overlay"><a href="#" class="project-link"><i class="ph ph-arrow-up-right"></i></a><a href="#" class="project-link"><i class="ph ph-github-logo"></i></a></div></div>
+                        <div class="project-content"><div class="project-tags"><span class="tag">Flutter</span></div><h3 class="project-title">Crypto Wallet</h3><p class="project-description">Secure cryptocurrency wallet app.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag"><i class="ph ph-quotes"></i>Testimonials</span>
+                    <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="testimonial-text">"Alex is exceptional. Delivered ahead of schedule with attention to detail that exceeded our expectations!"</p>
+                        <div class="testimonial-author"><div class="author-avatar"><i class="ph-fill ph-user"></i></div><div class="author-info"><h4>Sarah Johnson</h4><p>CEO, TechStart</p></div><div class="author-rating"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div></div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="testimonial-text">"Working with Alex was fantastic. Our vision became a beautiful, functional website!"</p>
+                        <div class="testimonial-author"><div class="author-avatar"><i class="ph-fill ph-user"></i></div><div class="author-info"><h4>Michael Chen</h4><p>Founder, DesignHub</p></div><div class="author-rating"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div></div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="testimonial-text">"Technical expertise and creative approach made our app stand out. Highly recommended!"</p>
+                        <div class="testimonial-author"><div class="author-avatar"><i class="ph-fill ph-user"></i></div><div class="author-info"><h4>Emily Rodriguez</h4><p>PM, AppWorks</p></div><div class="author-rating"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div></div>
+                    </div>
+                </div>
+                <div class="testimonials-nav">
+                    <button class="nav-arrow prev" id="prev-testimonial"><i class="ph ph-arrow-left"></i></button>
+                    <div class="nav-dots"><button class="dot active" data-index="0"></button><button class="dot" data-index="1"></button><button class="dot" data-index="2"></button></div>
+                    <button class="nav-arrow next" id="next-testimonial"><i class="ph ph-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag"><i class="ph ph-envelope"></i>Get In Touch</span>
+                    <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+                    <p class="section-description">Have a project? Let's create something amazing!</p>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card"><div class="contact-icon"><i class="ph-fill ph-envelope"></i></div><div class="contact-details"><h3>Email</h3><a href="mailto:hello@alexmorgan.dev">hello@alexmorgan.dev</a></div></div>
+                        <div class="contact-card"><div class="contact-icon"><i class="ph-fill ph-phone"></i></div><div class="contact-details"><h3>Phone</h3><a href="tel:+15551234567">+1 (555) 123-4567</a></div></div>
+                        <div class="contact-card"><div class="contact-icon"><i class="ph-fill ph-map-pin"></i></div><div class="contact-details"><h3>Location</h3><p>San Francisco, CA</p></div></div>
+                        <div class="social-links"><h3>Follow Me</h3><div class="social-icons"><a href="#" class="social-icon"><i class="ph-fill ph-github-logo"></i></a><a href="#" class="social-icon"><i class="ph-fill ph-linkedin-logo"></i></a><a href="#" class="social-icon"><i class="ph-fill ph-twitter-logo"></i></a><a href="#" class="social-icon"><i class="ph-fill ph-dribbble-logo"></i></a></div></div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row"><div class="form-group"><label for="name">Name</label><input type="text" id="name" placeholder="John Doe" required></div><div class="form-group"><label for="email">Email</label><input type="email" id="email" placeholder="john@example.com" required></div></div>
+                        <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" placeholder="Project Inquiry" required></div>
+                        <div class="form-group"><label for="message">Message</label><textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea></div>
+                        <button type="submit" class="btn btn-primary btn-submit"><span>Send Message</span><i class="ph ph-paper-plane-tilt"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand"><a href="#" class="logo"><span class="logo-icon"><i class="ph-fill ph-code"></i></span><span class="logo-text">Alex<span class="accent">.</span>dev</span></a><p>Crafting digital experiences with passion.</p></div>
+                <div class="footer-links">
+                    <div class="footer-column"><h4>Navigation</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li></ul></div>
+                    <div class="footer-column"><h4>Social</h4><ul><li><a href="#">GitHub</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">Twitter</a></li></ul></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Alex Morgan. All rights reserved.</p><p class="made-with">Made with <i class="ph-fill ph-heart"></i></p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
